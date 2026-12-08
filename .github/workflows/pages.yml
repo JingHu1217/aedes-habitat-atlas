@@ -19,7 +19,7 @@ jobs:
       - uses: ruby/setup-ruby@v1
         with: { ruby-version: "3.3", bundler-cache: true }
       - uses: actions/configure-pages@v5
-      - run: bundle exec jekyll build --baseurl "${{ steps.pages.outputs.base_path }}"
+      - run: bundle exec jekyll build
         env: { JEKYLL_ENV: production }
       - uses: actions/upload-pages-artifact@v3
   deploy:
