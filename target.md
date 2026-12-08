@@ -2,7 +2,6 @@
 layout: page
 title: Target & reliability
 status: done
-math: true
 standfirst: >-
   You cannot compare raw egg counts between traps. February is not July, and
   not every trap is checked in the same months. This page explains the number
@@ -28,9 +27,10 @@ the visit schedule alone.
 
 ## The adjustment
 
-$$y^*_{ij} = y_{ij} - \text{mean}(y \mid s, m) + \text{mean}(y \mid s)$$
-
-$$s_i = \text{mean}_j \; y^*_{ij}$$
+<div class="formula">
+y*<sub>ij</sub> &nbsp;=&nbsp; y<sub>ij</sub> &nbsp;&minus;&nbsp; mean(y | state, month) &nbsp;+&nbsp; mean(y | state)<br>
+s<sub>i</sub> &nbsp;=&nbsp; mean over j of y*<sub>ij</sub>
+</div>
 
 where `s` is the state and `m` the month. Writing the state-month mean as a
 level plus a seasonal deviation, `mean(y | s,m) = μ_s + σ_{s,m}`, the

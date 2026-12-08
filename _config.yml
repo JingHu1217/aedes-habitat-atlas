@@ -13,11 +13,6 @@ markdown: kramdown
 kramdown:
   input: GFM
   syntax_highlighter: rouge
-  # Leave $$...$$ as text. KaTeX renders it in the browser; if kramdown wrapped
-  # it in <script type="math/tex"> instead, KaTeX's auto-render would not see it.
-  math_engine: nil
-sass:
-  style: compressed
 
 # Left-rail page order.
 nav:
