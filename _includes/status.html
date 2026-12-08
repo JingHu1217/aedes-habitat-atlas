@@ -1,0 +1,9 @@
+{%- assign s = include.s -%}
+{%- case s -%}
+{%- when 'done' -%}{%- assign t = 'done' -%}
+{%- when 'running' -%}{%- assign t = 'running' -%}
+{%- when 'planned' -%}{%- assign t = 'planned' -%}
+{%- when 'provisional' -%}{%- assign t = 'provisional' -%}
+{%- else -%}{%- assign t = s -%}
+{%- endcase -%}
+<span class="chip chip-{{ s }}" title="{{ include.note | default: t }}">{{ t }}</span>

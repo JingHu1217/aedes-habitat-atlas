@@ -1,0 +1,19 @@
+<nav class="rail" id="rail" aria-label="Site">
+  <a class="brand" href="{{ '/' | relative_url }}">
+    <span class="brand-name">{{ site.title }}</span>
+    <span class="brand-tag">{{ site.tagline }}</span>
+  </a>
+  <div class="rail-group" id="toc-group" hidden>
+    <h2 class="rail-h">On this page</h2>
+    <ul class="rail-list" id="toc"></ul>
+  </div>
+  <div class="rail-group">
+    <h2 class="rail-h">Pages</h2>
+    <ul class="rail-list">
+      {% for item in site.nav %}
+      {%- assign u = item.url | relative_url -%}
+      <li><a href="{{ u }}"{% if page.url == item.url %} class="here" aria-current="page"{% endif %}>{{ item.title }}</a></li>
+      {% endfor %}
+    </ul>
+  </div>
+</nav>

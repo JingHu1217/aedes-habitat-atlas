@@ -1,0 +1,39 @@
+title: Aedes Habitat Atlas
+tagline: Where disease-carrying mosquitoes do best, and who lives there
+description: >-
+  Aedes habitat suitability predicted for any locality in Brazil from open
+  satellite data, calibrated by ovitrap egg counts. Completed results are kept
+  separate from work still in progress.
+author: Jing Hu
+baseurl: "/aedes-habitat-atlas"
+url: "https://jinghu1217.github.io"
+repo: "https://github.com/JingHu1217/aedes-habitat-atlas"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  syntax_highlighter: rouge
+  # Leave $$...$$ as text. KaTeX renders it in the browser; if kramdown wrapped
+  # it in <script type="math/tex"> instead, KaTeX's auto-render would not see it.
+  math_engine: nil
+sass:
+  style: compressed
+
+# Left-rail page order.
+nav:
+  - { title: Overview,            url: /            }
+  - { title: Data,                url: /data/       }
+  - { title: Target & reliability, url: /target/    }
+  - { title: Model & validation,  url: /model/      }
+  - { title: Results,             url: /results/    }
+  - { title: Exposure,            url: /exposure/   }
+  - { title: Dengue validation,   url: /validation/ }
+  - { title: Maps & downloads,    url: /maps/       }
+  - { title: Code,                url: /code/       }
+  - { title: About,               url: /about/      }
+
+defaults:
+  - scope: { path: "" }
+    values: { layout: page }
+
+exclude: [Gemfile, Gemfile.lock, README.md, vendor, .github]
